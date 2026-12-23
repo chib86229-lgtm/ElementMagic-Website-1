@@ -1,0 +1,2 @@
+Mở file index.html bằng trình duyệt. Nút tải xuống trỏ tới thư mục files/ (ElementMagic-12.3.0.jar).
+Cài mod: bỏ file .jar và Fabric API vào thư mục mods của Minecraft 1.21.1 (Fabric).
